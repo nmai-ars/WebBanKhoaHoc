@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh Sách Khóa Học</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+<body>
+    <!-- Header -->
+    
+        <!-- Header -->
+    <div class="nav-header">
+        <nav class="nav-container" style="height: 1.7rem;">
+            <a href="index.html" class="logo">
+                <img src="hinhanh/logo.png" alt="logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="course.html">Khóa Học</a></li>
+                <li><a href="introduce.html">Giới Thiệu</a></li>
+                <li><a href="contact.html">Liên Hệ</a></li>
+            </ul>
+            <div class="burger-menu" id="burgerMenu">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </div>
+    
+
+    <header>
+        <h1>Khám Phá Các Khóa Học Lập Trình</h1>
+        <p>Phát triển kỹ năng toàn diện với các khóa học đa dạng của chúng tôi.</p>
+    </header>
+
+    <div class="carousel-container">
+        <div class="carousel-slide fade">
+            <img src="hinhanh/panel1.jfif" alt="Banner Khuyến Mãi">
+            <div class="carousel-text">Tổng Khai Giảng Lập Trình & CSDL - Giảm 30%</div>
+        </div>
+        <div class="carousel-slide fade">
+            <img src="hinhanh/panel2.jfif" alt="Banner Khóa Học Mới">
+            <div class="carousel-text">Ra Mắt Khóa Học Fullstack Mới</div>
+        </div>
+        <a class="carousel-prev">&#10094;</a>
+        <a class="carousel-next">&#10095;</a>
+    </div>
+
+    <div class="container">
+        <div class="page-layout">
+            <aside class="sidebar">
+                <h3><i class="fas fa-folder-open"></i> Danh Mục</h3>
+                <ul id="category-list">
+                    <li class="sidebar-item active" data-category="all">
+                        <div class="item-header">Tất cả khóa học</div>
+                    </li>
+                    <li class="sidebar-item" data-category="Frontend">
+                        <div class="item-header">Frontend</div>
+                    </li>
+                    <li class="sidebar-item" data-category="Backend">
+                        <div class="item-header">Backend</div>
+                    </li>
+                    <li class="sidebar-item" data-category="Tools & DevOps">
+                        <div class="item-header">Tools & DevOps</div>
+                    </li>
+                </ul>
+            </aside>
+
+            <main class="main-content">
+                <div class="controls">
+                    <input type="text" id="search-input" placeholder="Tìm kiếm khóa học theo tên...">
+                    <select id="level-filter">
+                        <option value="all">Tất cả cấp độ</option>
+                        <option value="Cơ bản">Cơ bản</option>
+                        <option value="Nâng cao">Nâng cao</option>
+                    </select>
+                </div>
+
+                <div id="courses-container">
+                    </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

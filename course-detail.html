@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Khóa Học</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+<body>
+
+    <div class="container">
+        <section class="course-hero-section">
+            <h1 id="hero-title">Đang tải...</h1>
+            <p id="hero-description">...</p>
+            <div class="hero-meta-pills">
+                <span class="pill bestseller"><i class="fas fa-gem"></i> Bestseller</span>
+                <span class="pill rating" id="hero-rating">...</span>
+            </div>
+            <div class="hero-instructor" id="hero-instructor">
+                ...
+            </div>
+        </section>
+
+        <div class="course-detail-layout">
+            <div class="course-content">
+
+                <h2><i class="fas fa-bullseye"></i> Tổng quan khóa học</h2>
+                <p id="course-goals">Nội dung tổng quan...</p>
+
+                <div class="roadmap-video-container">
+                    <h2><i class="fas fa-video"></i>Giới Thiệu Lộ Trình</h2>
+                    <div class="video-wrapper">
+                        <video id="roadmap-video-player" controls autoplay muted loop>
+                            <source id="roadmap-video-source" src="" type="video/mp4">
+                            Trình duyệt của bạn không hỗ trợ thẻ video.
+                        </video>
+                    </div>
+                </div>
+                
+                <div class="video-trailer">
+                    <img id="course-detail-image" src="" alt="Mô tả khóa học" style="width: 100%; height: auto; display: none;">
+                </div>
+
+                <h2><i class="fas fa-list-ul"></i> Nội dung bài học</h2>
+                <ul id="course-curriculum" class="curriculum-list">
+                </ul>
+
+                <h2><i class="fas fa-lightbulb"></i> Lợi ích sau khóa học</h2>
+                <ul id="course-benefits" class="benefits-list">
+                </ul>
+            </div>
+
+            <aside class="course-sidebar">
+                <div class="payment-card-widget">
+                    <div class="payment-card-image-wrapper">
+                        <img id="payment-card-image" src="https://via.placeholder.com/400x225.png?text=Loading..." alt="Course thumbnail">
+                        <div id="payment-card-title-overlay" class="image-overlay-text"></div>
+                    </div>
+                    <div class="payment-card-body">
+                        <div class="price-info">
+                            <span class="current-price" id="payment-card-price">...</span>
+                            <span class="original-price" id="payment-card-original-price">...</span>
+                        </div>
+                        <button class="enroll-button">
+                            Đăng ký học
+                        </button>
+                        <ul class="course-info-list">
+                            <li><span><i class="fas fa-calendar-alt"></i> Ngày khai giảng</span> <strong id="info-start-date">...</strong></li>
+                            <li><span><i class="fas fa-calendar-day"></i> Lịch học</span> <strong id="info-schedule">...</strong></li>
+                            <li><span><i class="fas fa-clock"></i> Giờ học</span> <strong id="info-time">...</strong></li>
+                            <li><span><i class="fas fa-book-open"></i> Số lượng bài giảng</span> <strong id="info-lectures">...</strong></li>
+                            <li><span><i class="fas fa-chalkboard-teacher"></i> Giảng viên</span> <strong id="info-instructor">...</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h3><i class="fas fa-tasks"></i> Yêu cầu đầu vào</h3>
+                    <ul id="course-requirements">
+                    </ul>
+                </div>
+            </aside>
+        </div>
+        
+        <div class="reviews-section">
+            <h2><i class="fas fa-thumbs-up"></i> Review từ học viên cũ</h2>
+            <div id="course-reviews" class="reviews-grid">
+            </div>
+        </div>
+
+        <section class="comment-section">
+            <h2><i class="fas fa-comments"></i> Bình luận & Thảo luận</h2>
+            <form id="comment-form" class="comment-form">
+                <input type="text" id="comment-author" placeholder="Tên của bạn" required>
+                <textarea id="comment-text" rows="4" placeholder="Viết bình luận của bạn ở đây..." required></textarea>
+                <button type="submit">Gửi bình luận</button>
+            </form>
+            <div id="comment-list" class="comment-list">
+            </div>
+        </section>
+
+        <section class="other-courses-section">
+            <h2><i class="fas fa-graduation-cap"></i> Khám phá các khóa học khác</h2>
+            <div id="other-courses-container" class="course-grid">
+                </div>
+        </section>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Toán Khóa Học</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+<body>
+    <header>
+        <h1>Hoàn Tất Đăng Ký</h1>
+        <p>Chỉ còn vài bước nữa để bắt đầu hành trình chinh phục kiến thức!</p>
+    </header>
+
+    <div class="container">
+        <div class="payment-layout">
+            <div class="order-summary">
+                <h2>Tóm Tắt Đơn Hàng</h2>
+                <div id="summary-card" class="summary-card-hidden">
+                    <img id="summary-course-image" src="" alt="Course Image">
+                    <h3 id="summary-course-title">Tên khóa học</h3>
+                    <p class="price" id="summary-course-price">Giá</p>
+
+                    <ul class="course-info-list">
+                        <li>
+                            <span><i class="fas fa-calendar-alt"></i> Ngày khai giảng</span> 
+                            <strong id="summary-start-date">...</strong>
+                        </li>
+                        <li>
+                            <span><i class="fas fa-calendar-day"></i> Lịch học</span> 
+                            <strong id="summary-schedule">...</strong>
+                        </li>
+                        <li>
+                            <span><i class="fas fa-clock"></i> Giờ học</span> 
+                            <strong id="summary-time">...</strong>
+                        </li>
+                        <li>
+                            <span><i class="fas fa-chalkboard-teacher"></i> Giảng viên</span> 
+                            <strong id="summary-instructor">...</strong>
+                        </li>
+                    </ul>
+                </div>
+                <div id="summary-loading">
+                    <p>Đang tải thông tin khóa học...</p>
+                </div>
+            </div>
+
+            <div class="payment-form-container">
+                <form id="payment-form">
+                    <fieldset>
+                        <legend>Thông Tin Cá Nhân</legend>
+                        <label for="full-name">Họ và tên</label>
+                        <input type="text" id="full-name" name="full-name" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="phone">Số điện thoại</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Chọn Phương Thức Thanh Toán</legend>
+                        <div class="payment-method">
+                            <input type="radio" id="credit-card" name="payment-method" value="credit-card" checked>
+                            <label for="credit-card"><i class="fas fa-credit-card"></i> Thẻ Tín dụng / Ghi nợ</label>
+                        </div>
+                        <div class="payment-method">
+                            <input type="radio" id="bank-transfer" name="payment-method" value="bank-transfer">
+                            <label for="bank-transfer"><i class="fas fa-university"></i> Chuyển khoản ngân hàng</label>
+                        </div>
+                        <div class="payment-method">
+                            <input type="radio" id="e-wallet" name="payment-method" value="e-wallet">
+                            <label for="e-wallet"><i class="fas fa-wallet"></i> Ví điện tử (Momo/ZaloPay)</label>
+                        </div>
+                    </fieldset>
+
+                    <div id="payment-details-container">
+                        <div id="credit-card-details" class="payment-details">
+                            <label for="card-number">Số thẻ</label>
+                            <input type="text" id="card-number" placeholder="1111 2222 3333 4444">
+                            <label for="card-name">Tên trên thẻ</label>
+                            <input type="text" id="card-name" placeholder="NGUYEN VAN A">
+                            <div class="card-info-row">
+                                <div>
+                                    <label for="expiry-date">Ngày hết hạn</label>
+                                    <input type="text" id="expiry-date" placeholder="MM/YY">
+                                </div>
+                                <div>
+                                    <label for="cvc">CVC</label>
+                                    <input type="text" id="cvc" placeholder="123">
+                                </div>
+                            </div>
+                        </div>
+                        <div id="bank-transfer-details" class="payment-details hidden">
+                            <div class="instructions">
+                                <p>Vui lòng chuyển khoản với nội dung sau:</p>
+                                <p><strong>Nội dung:</strong> <span id="transfer-content"></span></p>
+                                <p><strong>Ngân hàng:</strong> Techcombank</p>
+                                <p><strong>Số tài khoản:</strong> 190123456789</p>
+                                <p><strong>Chủ tài khoản:</strong> CONG TY GIAO DUC ABC</p>
+                            </div>
+                        </div>
+                        <div id="e-wallet-details" class="payment-details hidden">
+                            <div class="instructions">
+                                <p>Quét mã QR bằng ứng dụng Momo hoặc ZaloPay của bạn.</p>
+                                <img src="hinhanh/qr.png" alt="QR Code" class="qr-code">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="enroll-button">
+                        <i class="fas fa-lock"></i> Hoàn tất thanh toán
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

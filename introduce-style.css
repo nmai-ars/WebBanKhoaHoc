@@ -1,0 +1,1721 @@
+/* General Styles */
+:root {
+  --primary-color: #4a90e2; /* Xanh dương hiện đại */
+  --secondary-color: #50e3c2; /* Xanh ngọc tươi mới */
+  --accent-color: #ffc107; /* Vàng làm điểm nhấn */
+  --text-color: #333;
+  --light-gray: #f8f9fa;
+  --dark-gray: #6c757d;
+  --border-radius: 12px; /* Góc bo tròn lớn hơn một chút */
+  --padding-section: 90px 0; /* Khoảng đệm lớn hơn cho sự "thoáng" */
+  --font-heading: "Poppins", sans-serif; /* Font hiện đại cho tiêu đề */
+  --font-body: "Open Sans", sans-serif; /* Font dễ đọc cho nội dung */
+  --shadow-light: 0 6px 20px rgba(0, 0, 0, 0.09); /* Đổ bóng nhẹ và rõ hơn */
+  --shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.18); /* Đổ bóng khi hover */
+
+  /* Thêm biến màu RGB để dễ dùng trong rgba() */
+  --primary-color-rgb: 74, 144, 226;
+  --secondary-color-rgb: 80, 227, 194;
+}
+
+body {
+  font-family: var(--font-body);
+  margin: 0;
+  padding: 0;
+  line-height: 1.75; /* Tăng line-height cho dễ đọc */
+  color: var(--text-color);
+  background-color: #fff;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.introduce-container {
+  max-width: 1320px; /* Mở rộng introduce-container hơn nữa */
+  margin: 0 auto;
+  padding: 0 30px; /* Tăng padding ngang */
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  color: #2c3e50;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 4.5em; /* Lớn hơn cho Hero */
+  text-align: center;
+  line-height: 1.1;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05); /* Hiệu ứng chữ nhẹ */
+}
+
+h2 {
+  font-size: 3.2em;
+  text-align: center;
+  margin-bottom: 25px;
+  color: var(--primary-color);
+  position: relative;
+  padding-bottom: 15px;
+}
+h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 100px; /* Đường gạch dày và dài hơn */
+  height: 5px;
+  background-color: var(--secondary-color);
+  border-radius: 3px;
+}
+
+h3 {
+  font-size: 2.2em;
+  color: #34495e;
+}
+
+p {
+  margin-bottom: 18px; /* Tăng khoảng cách giữa các đoạn văn */
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #347bbd;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 35px; /* Tăng kích thước nút */
+  border-radius: 50px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease,
+    box-shadow 0.3s ease;
+  text-align: center;
+  font-size: 1.1em; /* Kích thước font lớn hơn */
+  box-shadow: var(--shadow-light);
+  text-transform: uppercase; /* Chữ hoa cho nút */
+  letter-spacing: 0.5px; /* Khoảng cách chữ */
+}
+
+.primary-btn {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: 2px solid var(--primary-color);
+}
+
+.primary-btn:hover {
+  background-color: #347bbd;
+  border-color: #347bbd;
+  transform: translateY(-5px); /* Dịch chuyển nhiều hơn */
+  box-shadow: var(--shadow-hover);
+}
+
+.secondary-btn {
+  background-color: var(--secondary-color);
+  color: #fff;
+  border: 2px solid var(--secondary-color);
+}
+
+.secondary-btn:hover {
+  background-color: #3dc0a0;
+  border-color: #3dc0a0;
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+.tertiary-btn {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+}
+
+.tertiary-btn:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 70px; /* Khoảng cách lớn hơn */
+}
+
+.section-intro-text {
+  font-size: 1.3em; /* Lớn hơn */
+  color: rgb(0, 0, 0);
+  max-width: 850px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-weight: 300; /* Nhẹ hơn */
+}
+
+/* Header & Navigation */
+header {
+  background-color: #fff;
+  padding: 25px 0; /* Padding lớn hơn */
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07); /* Đổ bóng rõ hơn */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  height: 80px;
+  text-decoration: none;
+  font-size: 2em;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.logo img {
+  height: 100%;
+  width: auto;
+  display: block;
+  max-width: 100%;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 45px; /* Khoảng cách giữa các mục nav */
+}
+
+.nav-links li a {
+  font-weight: 600;
+  color: var(--dark-gray);
+  position: relative;
+  padding-bottom: 10px; /* Tăng padding dưới cho hiệu ứng gạch chân */
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.nav-links li a:hover {
+  color: var(--primary-color);
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 4px; /* Gạch chân dày hơn */
+  background-color: var(--primary-color);
+  border-radius: 2px;
+  transition: width 0.3s ease-out;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+  width: 100%;
+}
+
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 7px; /* Khoảng cách giữa các thanh */
+}
+.burger-menu.open .bar:nth-child(1) {
+  transform: translateY(10px) rotate(45deg);
+}
+.burger-menu.open .bar:nth-child(2) {
+  opacity: 0;
+}
+.burger-menu.open .bar:nth-child(3) {
+  transform: translateY(-10px) rotate(-45deg);
+}
+
+.burger-menu .bar {
+  width: 30px; /* Thanh burger dài hơn */
+  height: 4px; /* Thanh burger dày hơn */
+  background-color: var(--text-color);
+  border-radius: 2px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hero Section (Updated) */
+.introduce-hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 120px 0; /* Tăng padding để có không gian */
+  background: linear-gradient(135deg, #2c3e50, #1a252f); /* Nền tối hơn */
+  overflow: hidden;
+  position: relative;
+  color: #fff; /* Chữ trắng cho nền tối */
+}
+
+/* Điều chỉnh lại màu chữ của h1 và p cho nền tối */
+.introduce-hero-content h1 {
+  color: #fff; /* Màu chữ trắng cho tiêu đề */
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); /* Đổ bóng rõ hơn */
+  text-align: left;
+}
+
+.introduce-hero-content p {
+  color: rgba(255, 255, 255, 0.8); /* Màu chữ xám nhạt */
+}
+
+/* Container trong Hero Section để sắp xếp nội dung và ảnh */
+.hero-flex-container {
+  display: flex;
+  flex-direction: column; /* Mặc định xếp dọc trên mobile */
+  align-items: center;
+  justify-content: center;
+  gap: 60px; /* Khoảng cách giữa nội dung và bộ sưu tập ảnh */
+}
+
+@media (min-width: 992px) {
+  .hero-flex-container {
+    flex-direction: row; /* Xếp ngang trên desktop */
+    text-align: left; /* Căn trái nội dung trên desktop */
+    justify-content: space-between;
+    gap: 80px;
+  }
+  .introduce-hero-content {
+    text-align: left; /* Đảm bảo căn trái nội dung */
+  }
+}
+
+.introduce-hero-content {
+  max-width: 600px; /* Rộng hơn cho nội dung */
+  z-index: 2;
+  animation: fadeInLeft 1s ease-out; /* Hiệu ứng động */
+}
+
+.introduce-hero-content h1 {
+  font-size: 4.8em; /* Điều chỉnh font cho phù hợp */
+  margin-bottom: 25px;
+  line-height: 1.1;
+}
+
+.introduce-hero-content p {
+  font-size: 1.6em;
+  margin-bottom: 40px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center; /* Căn giữa nút trên mobile */
+}
+
+@media (min-width: 992px) {
+  .hero-buttons {
+    justify-content: flex-start; /* Căn trái nút trên desktop */
+  }
+}
+
+.hero-team-collection {
+  position: relative;
+  width: 100%;
+  max-width: 650px; /* Chiều rộng tối đa cho bộ sưu tập */
+  height: 500px; /* Chiều cao cố định cho bộ sưu tập, tăng lên để chứa ảnh 4 */
+  display: grid;
+  /* Chia thành 8 cột và 8 hàng để kiểm soát vị trí tốt hơn */
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  gap: 10px; /* Khoảng cách nhỏ hơn giữa các ảnh trong grid */
+  animation: fadeInRight 1s ease-out; /* Hiệu ứng động */
+  filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.4)); /* Đổ bóng mạnh hơn */
+}
+
+.hero-team-collection .collection-item {
+  background-color: var(--light-gray); /* Màu nền tạm thời cho ảnh */
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-light);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, z-index 0.3s ease;
+  display: flex; /* Để căn giữa ảnh bên trong */
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-team-collection .collection-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-team-collection .collection-item:hover {
+  transform: scale(1.1) translateY(-8px) rotate(2deg); /* Phóng to, nhấc lên và xoay nhẹ khi hover */
+  box-shadow: var(--shadow-hover);
+  z-index: 100; /* Đảm bảo ảnh hover nằm trên cùng */
+}
+
+/* Sắp xếp và kích thước cụ thể cho từng ảnh */
+
+/* Ảnh 0 (Ảnh lớn làm gốc) */
+.hero-team-collection .item-0 {
+  grid-area: 2 / 2 / 7 / 8; /* Chiếm phần lớn diện tích trung tâm */
+  z-index: 35; /* Nằm trên ảnh 2 */
+  border: 5px solid var(--primary-color); /* Viền nổi bật */
+}
+
+/* Ảnh 1 (Trên ảnh lớn, nhỏ hơn 1/3 ảnh gốc) */
+.hero-team-collection .item-1 {
+  grid-area: 1 / 3 / 4 / 6; /* Nằm trên phần trên của ảnh 0 */
+  /* Kích thước tương đối với ảnh 0. Ảnh 0 chiếm 60% chiều rộng grid, ảnh 1 chiếm 37.5% của grid -> khoảng 62.5% của ảnh 0 */
+  /* Để đơn giản, chúng ta sẽ điều chỉnh grid-area để nó chiếm khoảng 1/3 chiều ngang của ảnh gốc */
+  transform: rotate(-5deg); /* Xoay nhẹ */
+  margin-top: -35px; /* Kéo lên trên nhiều hơn 5px */
+  margin-left: 10px; /* Dịch sang phải chút */
+  z-index: 20; /* Nằm trên ảnh 0 */
+  border: 3px solid var(--secondary-color);
+}
+
+/* Ảnh 2 (Góc trên bên phải ảnh gốc, nhỏ hơn 2/3 ảnh gốc) */
+.hero-team-collection .item-2 {
+  grid-area: 1 / 6 / 4 / 9; /* Nằm góc trên bên phải ảnh 0 */
+  transform: rotate(8deg); /* Xoay */
+  margin-top: -20px;
+  margin-right: -10px; /* Kéo ra ngoài biên phải một chút */
+  z-index: 30; /* Nằm trên ảnh 0 và ảnh 1 */
+  border: 3px solid var(--accent-color);
+}
+
+/* Ảnh 3 (Dưới góc trái ảnh gốc, nhỏ hơn 1/4 ảnh 1) */
+.hero-team-collection .item-3 {
+  grid-area: 6 / 1 / 9 / 3; /* Nằm góc dưới bên trái ảnh 0 */
+  /* Kích thước tương đối với ảnh 1. Ảnh 1 chiếm 3 cột, ảnh 3 chiếm 2 cột -> khoảng 2/3 ảnh 1. Để đạt 1/4, cần nhỏ hơn nữa. */
+  /* Với grid 8x8, ảnh 1 chiếm 3 cột (3/8), ảnh 3 chiếm 2 cột (2/8). Để là 1/4 của ảnh 1, ảnh 3 phải chiếm 0.75 cột => grid area không linh hoạt như vậy. */
+  /* Ta sẽ dùng kích thước cố định hoặc scale. Ở đây, sẽ sử dụng grid-area nhỏ và kết hợp với scale nếu cần.*/
+  transform: rotate(-12deg); /* Xoay nhiều hơn */
+  margin-left: -20px;
+  margin-bottom: -10px;
+  z-index: 40; /* Nằm trên tất cả các ảnh trước đó */
+  border: 2px solid var(--primary-color);
+}
+
+/* Ảnh 4 (Dưới tất cả, lớn hơn ảnh 1 1/4) */
+.hero-team-collection .item-4 {
+  grid-area: 7 / 3 / 9 / 8; /* Nằm dưới cùng, rộng hơn */
+  /* Ảnh 1 chiếm 3 cột. Ảnh 4 lớn hơn ảnh 1 1/4 nghĩa là 1.25 * 3 cột = 3.75 cột.
+    Với grid 8 cột, 5 cột (5/8) là 62.5% của tổng chiều rộng. Ảnh 1 là 3/8 = 37.5%.
+    62.5% / 37.5% = 1.66 lần. Vẫn chưa đạt 1.25 lần.
+    Để đơn giản hóa, chúng ta sẽ làm cho nó lớn hơn ảnh 1 đáng kể, bao phủ phần dưới. */
+  transform: rotate(3deg); /* Xoay nhẹ */
+  margin-bottom: -20px;
+  margin-right: 20px;
+  z-index: 5; /* Nằm dưới ảnh 0 và các ảnh nhỏ khác, nhưng trên nền */
+  border: 4px solid var(--secondary-color);
+}
+
+/* Responsive cho bộ sưu tập ảnh */
+@media (max-width: 992px) {
+  .hero-team-collection {
+    height: 400px; /* Điều chỉnh chiều cao cho tablet */
+    width: 100%;
+    max-width: 500px;
+    transform: scale(1); /* Bỏ thu nhỏ */
+    /* Trên tablet, chúng ta có thể đơn giản hóa bằng cách chỉ hiển thị ảnh chính và ảnh phụ quan trọng */
+    grid-template-columns: repeat(4, 1fr); /* Đơn giản hóa grid */
+    grid-template-rows: repeat(4, 1fr);
+    gap: 10px;
+  }
+  .collection-item {
+    box-shadow: var(--shadow-light); /* Giảm bóng */
+  }
+
+  /* Ảnh 0 (Ảnh chính) */
+  .hero-team-collection .item-0 {
+    grid-area: 1 / 1 / 5 / 5; /* Chiếm gần hết trung tâm */
+    border: 4px solid var(--primary-color);
+    transform: none; /* Bỏ xoay */
+    z-index: 15; /* Đảm bảo nằm trên ảnh 1 trên tablet */
+  }
+
+  /* Ảnh 1 (trên ảnh chính) */
+  .hero-team-collection .item-1 {
+    grid-area: 1 / 3 / 3 / 5; /* Vẫn nằm trên góc phải của ảnh chính */
+    transform: rotate(5deg);
+    margin: -15px -5px 0 0;
+    z-index: 20;
+    border: 2px solid var(--secondary-color);
+  }
+
+  /* Ẩn các ảnh phụ khác trên tablet và mobile để giữ bố cục gọn gàng */
+  .hero-team-collection .item-2,
+  .hero-team-collection .item-3,
+  .hero-team-collection .item-4 {
+    display: none;
+  }
+
+  .introduce-hero-content h1 {
+    font-size: 3.5em;
+  }
+  .introduce-hero-content p {
+    font-size: 1.3em;
+  }
+}
+
+@media (max-width: 768px) {
+  .introduce-hero-section {
+    padding: 80px 0;
+  }
+  .introduce-hero-content h1 {
+    font-size: 3em;
+  }
+  .introduce-hero-content p {
+    font-size: 1.15em;
+  }
+  .hero-team-collection {
+    height: 300px; /* Điều chỉnh chiều cao cho mobile */
+    gap: 5px;
+    /* Trên mobile, chỉ hiển thị ảnh chính */
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+  }
+  .hero-team-collection .item-0 {
+    grid-area: 1 / 1 / 2 / 2; /* Chiếm toàn bộ khoảng trống */
+    border: 3px solid var(--primary-color);
+    z-index: 1; /* Đảm bảo nằm trên background */
+  }
+  .hero-team-collection .item-1 {
+    /* Đảm bảo ảnh 1 cũng bị ẩn */
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .introduce-hero-content h1 {
+    font-size: 2.5em;
+  }
+  .introduce-hero-content p {
+    font-size: 1em;
+  }
+  .hero-buttons {
+    flex-direction: column;
+  }
+  .hero-buttons .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+  .hero-team-collection {
+    height: 200px; /* Rất nhỏ trên mobile */
+  }
+}
+
+/* Story Section */
+.story-section {
+  padding: var(--padding-section) 0;
+  background-color: #fff;
+  text-align: left;
+}
+
+.story-highlight-box {
+  /* Bọc toàn bộ nội dung chính của story */
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* 2/3 cho text, 1/3 cho visual */
+  gap: 70px; /* Khoảng cách lớn */
+  align-items: flex-start; /* Căn trên cùng */
+  margin-bottom: 60px;
+  background-color: var(--light-gray); /* Nền nhẹ cho box */
+  padding: 50px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.story-highlight-box::before {
+  /* Hiệu ứng viền nổi bật */
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(
+    45deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  z-index: -1;
+  border-radius: var(--border-radius);
+  opacity: 0.2;
+  filter: blur(8px);
+}
+
+.story-text-main {
+  font-size: 1.15em;
+  line-height: 1.8;
+  color: #444;
+}
+
+.story-visual-side {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.story-visual-side img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-light);
+}
+
+.story-quote {
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 25px;
+  border-radius: var(--border-radius);
+  text-align: center;
+  font-style: italic;
+  font-size: 1.1em;
+  box-shadow: var(--shadow-light);
+  position: relative;
+  z-index: 1; /* Đảm bảo quote nằm trên hình ảnh */
+}
+.story-quote i {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  color: var(--accent-color);
+}
+
+.mission-vision-values {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(350px, 1fr)
+  ); /* Rộng hơn cho mỗi cột */
+  gap: 45px; /* Khoảng cách lớn hơn */
+  margin-top: 70px;
+}
+
+.mvv-item {
+  background-color: var(--light-gray);
+  padding: 40px; /* Tăng padding */
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-light);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    border-left-color 0.3s ease;
+  border-left: 6px solid var(--primary-color); /* Đường viền nhấn dày hơn */
+  position: relative;
+}
+
+.mvv-item:hover {
+  transform: translateY(-10px); /* Dịch chuyển nhiều hơn khi hover */
+  box-shadow: var(--shadow-hover);
+  border-left-color: var(--secondary-color); /* Đổi màu viền khi hover */
+}
+
+.mvv-item h3 {
+  color: var(--primary-color);
+  margin-bottom: 20px; /* Khoảng cách lớn hơn */
+  font-size: 2em; /* Lớn hơn */
+  display: flex;
+  align-items: center;
+}
+.mvv-item h3 i {
+  font-size: 1.8em; /* Biểu tượng lớn hơn */
+  margin-right: 20px;
+  color: var(--secondary-color);
+  animation: bounceIn 0.8s ease-out; /* Hiệu ứng động nhẹ */
+}
+
+.mvv-item ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mvv-item ul li {
+  margin-bottom: 15px; /* Khoảng cách lớn hơn */
+  display: flex;
+  align-items: flex-start;
+  color: var(--dark-gray);
+  font-size: 1.05em;
+}
+
+.mvv-item ul li i {
+  color: var(--primary-color);
+  margin-right: 12px;
+  font-size: 1.3em;
+  margin-top: 3px;
+}
+
+/* Nổi bật chữ trong dấu ** */
+.highlight-value {
+  color: var(--primary-color); /* Màu nhấn chính */
+  font-weight: 700; /* Rất đậm */
+  background-color: rgba(var(--secondary-color-rgb), 0.1); /* Nền mờ cho chữ */
+  padding: 2px 6px;
+  border-radius: 4px;
+  display: inline-block; /* Để padding và background hoạt động tốt */
+  margin: 0 2px; /* Khoảng cách nhẹ */
+}
+.highlight-value-list {
+  /* Dành cho các giá trị trong danh sách */
+  color: var(--secondary-color); /* Màu nhấn phụ */
+  font-weight: 700;
+  text-shadow: 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+/* Team Section */
+.team-section {
+  padding: var(--padding-section) 0;
+  background-color: #f0f4f8;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 45px;
+}
+
+.team-member {
+  background-color: #fff;
+  padding: 35px; /* Tăng padding */
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-light);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.team-member::before {
+  /* Hiệu ứng overlay màu khi hover */
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, var(--primary-color), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: var(--border-radius);
+  z-index: 1;
+}
+
+.team-member:hover::before {
+  opacity: 0.1;
+}
+
+.team-member:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hover);
+}
+
+.member-photo-wrapper {
+  width: 180px; /* Ảnh lớn hơn */
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 25px auto;
+  border: 5px solid var(--primary-color); /* Viền ảnh nổi bật */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+.team-member:hover .member-photo-wrapper {
+  border-color: var(--secondary-color);
+  transform: scale(1.08); /* Phóng to ảnh nhiều hơn */
+}
+
+.team-member img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.team-member h3 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+  font-size: 1.8em;
+  position: relative;
+  z-index: 2; /* Đảm bảo tên nằm trên overlay */
+}
+
+.team-member .role {
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-bottom: 18px;
+  font-size: 1.05em;
+  position: relative;
+  z-index: 2;
+}
+
+.team-member .bio {
+  font-size: 1em;
+  color: var(--dark-gray);
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+/* USP Section */
+.usp-section {
+  padding: var(--padding-section) 0;
+  background: linear-gradient(to right, #ffffff, #e0f7fa);
+}
+
+.usp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 45px;
+  margin-top: 50px;
+}
+
+.usp-item {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-light);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 4px solid var(--primary-color); /* Viền dưới để nhấn mạnh */
+}
+
+.usp-item::before {
+  /* Hiệu ứng nền khi hover */
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    45deg,
+    rgba(var(--primary-color-rgb), 0.1),
+    rgba(var(--secondary-color-rgb), 0.1)
+  );
+  transform: scale(0);
+  opacity: 0;
+  transition: transform 0.4s ease-out, opacity 0.4s ease-out;
+  z-index: -1;
+  border-radius: var(--border-radius);
+}
+
+.usp-item:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hover);
+  border-bottom-color: var(--secondary-color); /* Đổi màu viền khi hover */
+}
+
+.usp-item:hover::before {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.icon-usp {
+  font-size: 4em; /* Biểu tượng lớn hơn */
+  color: var(--primary-color);
+  margin-bottom: 25px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.usp-item:hover .icon-usp {
+  color: var(--secondary-color);
+  transform: scale(1.1) rotate(5deg); /* Hiệu ứng phóng to và xoay nhẹ */
+}
+
+.usp-item h3 {
+  color: var(--primary-color);
+  margin-bottom: 18px;
+  font-size: 1.9em;
+}
+
+.usp-item p {
+  color: var(--dark-gray);
+  font-size: 1.05em;
+}
+
+/* Achievements Showcase Section - NEW STYLES */
+.achievements-showcase {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 80px; /* Tăng khoảng cách với USP grid */
+  padding: 40px;
+  background-color: var(--primary-color); /* Nền màu chính cho cả khối */
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-hover); /* Đổ bóng mạnh hơn */
+  color: #fff; /* Chữ màu trắng */
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.achievements-showcase::before {
+  /* Overlay hình học trang trí */
+  content: "";
+  position: absolute;
+  top: -50px;
+  left: -50px;
+  width: 150px;
+  height: 150px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  filter: blur(30px);
+  z-index: 0;
+}
+.achievements-showcase::after {
+  content: "";
+  position: absolute;
+  bottom: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  filter: blur(40px);
+  z-index: 0;
+}
+
+.achievement-card {
+  background-color: rgba(255, 255, 255, 0.1); /* Nền mờ cho từng card */
+  padding: 30px;
+  border-radius: var(--border-radius);
+  backdrop-filter: blur(5px); /* Hiệu ứng làm mờ nền phía sau */
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  position: relative;
+  z-index: 1; /* Đảm bảo card nằm trên overlay */
+}
+
+.achievement-card:hover {
+  transform: translateY(-8px);
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.achievement-card i {
+  font-size: 3.5em; /* Icon lớn hơn */
+  color: var(--secondary-color); /* Icon màu nhấn phụ */
+  margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+  font-size: 2.8em; /* Số liệu lớn và nổi bật */
+  color: #fff;
+  margin-bottom: 5px;
+  font-weight: 700;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.achievement-number {
+  display: block; /* Để số liệu là một dòng riêng */
+}
+
+.achievement-card p {
+  font-size: 1.1em;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 0;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+  padding: var(--padding-section) 0;
+  background-color: #f8fbfd;
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonial-carousel {
+  display: flex;
+  overflow: hidden;
+  scroll-behavior: smooth;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  padding-bottom: 40px;
+  align-items: stretch;
+
+  transition: transform 0.5s ease-in-out;
+}
+.testimonial-carousel-wrapper {
+  display: flex;
+  width: 300%; /* = 100% * số lượng items */
+}
+
+.testimonial-item {
+  flex: 0 0 100%;
+  max-width: 100%; /* Rộng hơn */
+  margin: 0 auto;
+  text-align: center;
+  padding: 50px; /* Tăng padding */
+  background-color: #fff;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-light);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 380px; /* Tăng chiều cao tối thiểu để có không gian */
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #eee; /* Viền nhẹ */
+}
+
+.testimonial-item:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.testimonial-content {
+  flex-grow: 1;
+  margin-bottom: 30px;
+}
+
+.testimonial-quote-icon {
+  font-size: 4em; /* Biểu tượng lớn hơn */
+  color: var(--accent-color);
+  margin-bottom: 20px;
+  line-height: 0.8; /* Giảm khoảng cách dòng */
+}
+
+.testimonial-item p {
+  font-size: 1.45em; /* Lời trích dẫn lớn và dễ đọc hơn */
+  font-style: italic;
+  color: var(--dark-gray);
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+.testimonial-author-info {
+  display: flex;
+  flex-direction: column; /* Xếp dọc hình ảnh và chi tiết */
+  align-items: center;
+  margin-top: 20px; /* Khoảng cách từ lời chứng thực */
+}
+
+.testimonial-author-info img {
+  width: 90px; /* Ảnh tác giả lớn hơn */
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid var(--primary-color); /* Viền ảnh nổi bật hơn */
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.testimonial-item:hover .testimonial-author-info img {
+  transform: scale(1.05);
+  border-color: var(--secondary-color);
+}
+
+.author-details {
+  text-align: center;
+}
+
+.author-details h4 {
+  color: var(--primary-color);
+  font-size: 1.4em; /* Tên tác giả lớn hơn */
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.author-details span {
+  font-size: 1.1em; /* Chức danh lớn hơn */
+  color: var(--dark-gray);
+  display: block; /* Để chức danh ở dòng riêng */
+  margin-bottom: 8px;
+}
+
+.rating {
+  color: var(--accent-color); /* Màu vàng cho sao */
+  font-size: 1.1em;
+}
+.rating i {
+  margin: 0 1px;
+}
+
+.view-story-btn {
+  display: inline-flex; /* Để icon và text trên cùng một dòng */
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px; /* Khoảng cách từ thông tin tác giả */
+  color: var(--primary-color);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.95em;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.view-story-btn:hover {
+  color: var(--secondary-color);
+  transform: translateX(5px);
+}
+.view-story-btn i {
+  transition: transform 0.3s ease;
+}
+.view-story-btn:hover i {
+  transform: translateX(5px);
+}
+
+.carousel-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(var(--primary-color-rgb), 0.85); /* Màu đậm hơn */
+  color: #fff;
+  border: none;
+  padding: 22px 26px; /* Nút lớn hơn nữa */
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 2.2em; /* Icon lớn hơn */
+  line-height: 1;
+  z-index: 10;
+  transition: background-color 0.3s ease, transform 0.2s ease,
+    box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-nav:hover {
+  background-color: var(--primary-color);
+  transform: translateY(-50%) scale(1.12); /* Phóng to nhiều hơn */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.prev-btn {
+  left: 50px;
+}
+
+.next-btn {
+  right: 50px;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  background-color: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.dot.active {
+  background-color: var(--primary-color);
+  transform: scale(1.3);
+  box-shadow: 0 0 0 3px rgba(var(--primary-color-rgb), 0.3);
+}
+
+/* FAQ Section */
+.faq-section {
+  padding: var(--padding-section) 0;
+  background-color: #fff;
+}
+
+.faq-accordion {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border: 1px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  margin-bottom: 25px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-light);
+}
+
+.faq-item:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.faq-question {
+  background-color: var(--light-gray);
+  padding: 25px 30px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.35em;
+  font-weight: 600;
+  color: #333;
+  transition: background-color 0.3s ease;
+  border-bottom: 1px solid #e0e0e0;
+}
+.faq-item:last-child .faq-question {
+  border-bottom: none;
+}
+
+.faq-question:hover {
+  background-color: #e9ecef;
+}
+
+.faq-question i {
+  transition: transform 0.3s ease;
+  color: var(--primary-color);
+  font-size: 1.1em;
+}
+
+.faq-question.active i {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 30px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.6s ease-out, padding 0.6s ease-out;
+  background-color: #fcfcfc;
+}
+
+.faq-answer p {
+  padding-top: 20px;
+  padding-bottom: 25px;
+  color: var(--dark-gray);
+  font-size: 1.1em;
+  line-height: 1.7;
+}
+
+/* Call-to-Action Section */
+.cta-section {
+  padding: var(--padding-section) 0;
+  background: linear-gradient(135deg, var(--primary-color), #2d5a8d);
+  color: #fff;
+  text-align: center;
+}
+
+.cta-section h2 {
+  color: #fff;
+  margin-bottom: 35px;
+}
+.cta-section h2::after {
+  background-color: #fff;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.cta-buttons .btn {
+  border-color: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cta-buttons .primary-btn {
+  background-color: #fff;
+  color: var(--primary-color);
+}
+.cta-buttons .primary-btn:hover {
+  background-color: #e0e0e0;
+  color: var(--primary-color);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.cta-buttons .secondary-btn {
+  background-color: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+.cta-buttons .secondary-btn:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.cta-buttons .tertiary-btn {
+  background-color: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+.cta-buttons .tertiary-btn:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.social-proof {
+  background-color: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.social-proof p {
+  margin-bottom: 0.5rem;
+}
+
+.recognition-logos {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+  justify-content: center;
+}
+
+.recognition-logos img {
+  height: 40px;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.recognition-logos a:hover img {
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 40px 0;
+  text-align: center;
+  font-size: 1em;
+}
+
+footer .introduce-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+footer p {
+  margin: 0;
+}
+
+.social-links {
+  margin-top: 15px;
+}
+
+.social-links a {
+  color: #ecf0f1;
+  font-size: 1.8em;
+  margin: 0 15px;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-links a:hover {
+  color: var(--secondary-color);
+  transform: translateY(-5px);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.1);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Utility for fade-in on scroll */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .introduce-container {
+    padding: 0 25px;
+  }
+  h1 {
+    font-size: 4em;
+  }
+  h2 {
+    font-size: 2.8em;
+  }
+  .introduce-hero-media {
+    max-width: 900px;
+  }
+  .story-highlight-box {
+    gap: 50px;
+    padding: 40px;
+  }
+  .mvv-item {
+    padding: 35px;
+  }
+  .prev-btn {
+    left: 25px;
+  }
+  .next-btn {
+    right: 25px;
+  }
+
+  .achievements-showcase {
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(200px, 1fr)
+    ); /* Giảm kích thước min */
+    padding: 30px;
+  }
+  .achievement-card h3 {
+    font-size: 2.2em; /* Điều chỉnh font cho nhỏ hơn */
+  }
+  .achievement-card p {
+    font-size: 1em;
+  }
+}
+
+@media (max-width: 992px) {
+  h1 {
+    font-size: 3.5em;
+  }
+  h2 {
+    font-size: 2.5em;
+  }
+  h3 {
+    font-size: 1.8em;
+  }
+
+  .introduce-hero-section {
+    padding: 60px 20px;
+  }
+  .introduce-introduce-hero-content {
+    margin-bottom: 40px;
+  }
+  .introduce-introduce-hero-content p {
+    font-size: 1.25em;
+  }
+
+  .story-highlight-box {
+    grid-template-columns: 1fr; /* Stack on smaller screens */
+    gap: 40px;
+    padding: 35px;
+  }
+  .story-text-main,
+  .story-visual-side {
+    animation: none;
+  }
+  .story-text-main {
+    order: 2;
+  }
+  .story-visual-side {
+    order: 1;
+  }
+  .story-quote {
+    margin-top: 20px;
+  }
+
+  .mvv-item {
+    padding: 30px;
+  }
+  .team-grid,
+  .usp-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+  }
+
+  .testimonial-item {
+    padding: 35px;
+    min-height: 290px; /* Điều chỉnh chiều cao */
+  }
+  .testimonial-item p {
+    font-size: 1.2em;
+  }
+  .carousel-nav {
+    padding: 15px 18px;
+    font-size: 1.5em;
+    left: 15px;
+    right: 15px;
+  }
+
+  .faq-question {
+    font-size: 1.25em;
+    padding: 20px;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  .cta-buttons .btn {
+    width: 85%;
+    max-width: 400px;
+  }
+
+  .achievements-showcase {
+    grid-template-columns: 1fr; /* Stack on mobile */
+    padding: 30px;
+  }
+  .achievement-card h3 {
+    font-size: 2.5em;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    padding: 20px 0;
+    border-top: 1px solid #eee;
+    z-index: 999;
+    transform: translateY(-100%);
+    transition: transform 0.3s ease-in-out;
+  }
+  .nav-links.active {
+    transform: translateY(0);
+  }
+  .nav-links li {
+    margin: 10px 0;
+    text-align: center;
+  }
+  .burger-menu {
+    display: flex;
+  }
+
+  h1 {
+    font-size: 3em;
+  }
+  h2 {
+    font-size: 2.2em;
+  }
+  h2::after {
+    width: 70px;
+  }
+  h3 {
+    font-size: 1.6em;
+  }
+
+  .section-intro-text {
+    font-size: 1.1em;
+  }
+
+  .introduce-hero-content p {
+    font-size: 1.15em;
+  }
+  .btn {
+    padding: 12px 25px;
+    font-size: 1em;
+  }
+
+  .story-highlight-box {
+    padding: 25px;
+  }
+  .story-quote p {
+    font-size: 1em;
+  }
+
+  .mvv-item,
+  .team-member,
+  .usp-item {
+    padding: 25px;
+  }
+  .mvv-item h3 i {
+    font-size: 1.5em;
+  }
+
+  .testimonial-item {
+    padding: 25px;
+    min-height: 260px; /* Điều chỉnh chiều cao */
+  }
+  .testimonial-item p {
+    font-size: 1.1em;
+  }
+  .testimonial-author-info img {
+    width: 80px; /* Nhỏ hơn trên mobile */
+    height: 80px;
+  }
+  .author-details h4 {
+    font-size: 1.2em;
+  }
+  .author-details span {
+    font-size: 1em;
+  }
+  .carousel-nav {
+    padding: 12px 15px;
+    font-size: 1.3em;
+  }
+
+  .faq-question {
+    font-size: 1.15em;
+    padding: 18px 20px;
+  }
+
+  footer .introduce-container {
+    flex-direction: column;
+  }
+  footer p {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .introduce-container {
+    padding: 0 15px;
+  }
+  h1 {
+    font-size: 2.5em;
+  }
+  h2 {
+    font-size: 1.8em;
+  }
+  h2::after {
+    width: 50px;
+    height: 3px;
+  }
+  h3 {
+    font-size: 1.3em;
+  }
+
+  .section-intro-text {
+    font-size: 1em;
+  }
+
+  .introduce-hero-content p {
+    font-size: 1em;
+  }
+  .btn {
+    font-size: 0.9em;
+    padding: 10px 20px;
+  }
+  .story-highlight-box {
+    gap: 30px;
+  }
+  .story-quote {
+    padding: 20px;
+  }
+  .mvv-item,
+  .team-member,
+  .usp-item {
+    padding: 20px;
+  }
+  .team-member img {
+    width: 120px;
+    height: 120px;
+  }
+  .member-photo-wrapper {
+    width: 130px;
+    height: 130px;
+  }
+
+  .icon-usp {
+    font-size: 3em;
+  }
+
+  .testimonial-item p {
+    font-size: 1em;
+  }
+  .testimonial-author-info img {
+    width: 70px;
+    height: 70px;
+  }
+  .carousel-nav {
+    left: 5px;
+    right: 5px;
+  }
+
+  .faq-question {
+    font-size: 1.1em;
+    padding: 15px;
+  }
+  .faq-answer p {
+    font-size: 0.95em;
+  }
+
+  .achievements-showcase {
+    padding: 25px;
+  }
+  .achievement-card h3 {
+    font-size: 2em;
+  }
+  .achievement-card i {
+    font-size: 3em;
+  }
+}

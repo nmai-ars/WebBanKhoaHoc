@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConnect Nền tảng Học tập</title>
+    <!-- Google Fonts - Inter for all text -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="index-style.css" rel="stylesheet">
+    <link href="introduce-style.css" rel="stylesheet">
+
+</head>
+<body class="antialiased">
+
+    <!-- Custom Alert Modal Structure -->
+    <div id="customAlertOverlay" class="custom-alert-overlay">
+        <div class="custom-alert-box">
+            <h3 id="customAlertTitle"></h3>
+            <p id="customAlertMessage"></p>
+            <button id="customAlertCloseButton">OK</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <nav class="introduce-container" style="height: 1.7rem;">
+            <a href="index.html" class="logo">
+                <img src="hinhanh/logo.png" alt="logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="course.html">Khóa Học</a></li>
+                <li><a href="introduce.html">Giới Thiệu</a></li>
+                <li><a href="contact.html">Liên Hệ</a></li>
+            </ul>
+            <div class="burger-menu" id="burgerMenu">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="overlay">
+            <div class="container hero-content">
+                <div class="hero-text-wrapper">
+                    <h1 class="hero-headline">
+                        Nâng tầm kỹ năng với các khóa học hàng đầu
+                    </h1>
+                    <p class="hero-subheadline">
+                        Nắm vững kiến thức chuyên sâu từ các chuyên gia hàng đầu trong ngành và đạt được mục tiêu sự nghiệp của bạn.
+                    </p>
+                </div>
+                
+                <div class="hero-image-wrapper">
+                    <!-- Placeholder image with light aesthetic -->
+                    <img src="hinhanh/hero.jpg" alt="Học viên đang học trực tuyến" class="hero-image">
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Platform/Unique Value Proposition Introduction -->
+        <section class="section-padding value-prop-section">
+            <div class="container">
+                <h2 class="section-title">Tại sao chọn EduConnect?</h2>
+                <div class="value-prop-grid">
+                    <div class="value-prop-item">
+                        <svg class="w-12 h-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243m11.314 0A8.996 8.996 0 0018 10c0-3.866-3.582-7-8-7s-8 3.134-8 7c0 1.763.67 3.424 1.88 4.717m-3.414 0H20"></path></svg>
+                        <h3>Giảng viên chuyên gia</h3>
+                        <p>Học hỏi từ các chuyên gia giàu kinh nghiệm trong lĩnh vực của họ.</p>
+                    </div>
+                    <div class="value-prop-item">
+                        <svg class="w-12 h-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002 12c0 2.071.305 4.027.831 5.828a13.364 13.364 0 001.353 2.128C5.034 21.054 7.022 22 9.5 22h5c2.478 0 4.466-.946 5.816-2.044a13.364 13.364 0 001.353-2.128C21.695 16.027 22 14.071 22 12c0-2.071-.305-4.027-.831-5.828a13.364 13.364 0 00-1.353-2.128z"></path></svg>
+                        <h3>Chương trình thực tiễn</h3>
+                        <p>Các dự án thực hành và nghiên cứu tình huống thực tế để ứng dụng thực tiễn.</p>
+                    </div>
+                    <div class="value-prop-item">
+                        <svg class="w-12 h-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3>Học tập linh hoạt</h3>
+                        <p>Truy cập khóa học mọi lúc, mọi nơi, trên mọi thiết bị, theo tốc độ của riêng bạn.</p>
+                    </div>
+                    <div class="value-prop-item">
+                        <svg class="w-12 h-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <h3>Chứng chỉ được công nhận</h3>
+                        <p>Kiếm chứng chỉ được công nhận trong ngành để nâng cao hồ sơ chuyên nghiệp của bạn.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular/Featured Courses -->
+        <section id="courses" class="section-padding courses-section">
+    <div class="container">
+        <h2 class="section-title">Các Khóa học Phổ biến của Chúng tôi</h2>
+        <div class="courses-grid">
+            <div class="course-card">
+                <img src="hinhanh/htmlcss_basic.png" alt="Khóa học HTML và CSS" class="course-card-image">
+                <div class="course-card-content">
+                    <h3><a href="course-detail.html?id=1" class="course-title-link">HTML & CSS cơ bản</a></h3>
+                    <p>Nắm vững các nguyên tắc cơ bản của HTML và CSS để xây dựng nền tảng web.</p>
+                    <div class="course-card-info">
+                        <span class="course-card-price">500.000đ</span>
+                        <span class="course-card-rating">
+                            <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.683-1.543 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.788.565-1.843-.197-1.543-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.92 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                            4.8
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="hinhanh/Mongodb_MySQL.jpg" alt="Khóa học Cơ sở dữ liệu" class="course-card-image">
+                <div class="course-card-content">
+                    <h3><a href="course-detail.html?id=6" class="course-title-link">Kết nối MongoDB/MySQL</a></h3>
+                    <p>Tìm hiểu cách kết nối và quản lý cơ sở dữ liệu MongoDB và MySQL.</p>
+                    <div class="course-card-info">
+                        <span class="course-card-price">2.200.000đ</span>
+                        <span class="course-card-rating">
+                            <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.683-1.543 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.788.565-1.843-.197-1.543-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.92 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                            4.7
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="hinhanh/node_express.jpg" alt="Khóa học Node.js và Express" class="course-card-image">
+                <div class="course-card-content">
+                    <h3><a href="course-detail.html?id=4" class="course-title-link">Node.js + Express</a></h3>
+                    <p>Xây dựng ứng dụng web mạnh mẽ với Node.js và khung Express.</p>
+                    <div class="course-card-info">
+                        <span class="course-card-price">1.200.000đ</span>
+                        <span class="course-card-rating">
+                            <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.683-1.543 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.788.565-1.843-.197-1.543-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.92 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                            4.9
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="hinhanh/docker.png" alt="Khóa học Docker" class="course-card-image">
+                <div class="course-card-content">
+                    <h3><a href="course-detail.html?id=8" class="course-title-link">Docker cơ bản</a></h3>
+                    <p>Hiểu những điều cơ bản về Docker để triển khai ứng dụng hiệu quả.</p>
+                    <div class="course-card-info">
+                        <span class="course-card-price">1.800.000đ</span>
+                        <span class="course-card-rating">
+                            <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.683-1.543 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.788.565-1.843-.197-1.543-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.92 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Notable Partners/Clients -->
+        <section class="section-padding partners-section">
+            <div class="container">
+                <h2 class="section-title">Được các Công ty Hàng đầu tin cậy</h2>
+                <div class="partners-logo-grid">
+                    <img src="hinhanh/vng.jpg" alt="Logo Công ty A" class="partner-logo">
+                    <img src="hinhanh/microsoftlogo.jpg" alt="Logo Công ty B" class="partner-logo">
+                    <img src="hinhanh/Nintendologo.png" alt="Logo Công ty C" class="partner-logo">
+                    <img src="hinhanh/ibmlogo.jpg" alt="Logo Công ty D" class="partner-logo">
+                    <img src="hinhanh/bandailogo.jpg" alt="Logo Công ty E" class="partner-logo">
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Articles/Blog Posts -->
+        <section id="blog" class="section-padding blog-section">
+            <div class="container">
+                <h2 class="section-title">Tin tức mới nhất từ Blog của Chúng tôi</h2>
+                <div class="blog-grid">
+                    <!-- Blog Post 1 -->
+                    <div class="blog-post-card">
+                        <img src="hinhanh/online_learning.jpg" alt="Bài viết blog về Tương lai của Giáo dục" class="blog-post-image">
+                        <div class="blog-post-content">
+                            <h3>Tương lai của Giáo dục Trực tuyến</h3>
+                            <p>Khám phá những đổi mới định hình cách chúng ta học trong thời đại kỹ thuật số.</p>
+                            <a href="#" class="blog-post-link">Đọc thêm &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Blog Post 2 -->
+                    <div class="blog-post-card">
+                        <img src="hinhanh/skill_issue.jpg" alt="Bài viết blog về Phát triển kỹ năng" class="blog-post-image">
+                        <div class="blog-post-content">
+                            <h3>5 Kỹ năng Thiết yếu để Phát triển Sự nghiệp</h3>
+                            <p>Thúc đẩy hành trình sự nghiệp của bạn với những năng lực quan trọng này.</p>
+                            <a href="#" class="blog-post-link">Đọc thêm &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Blog Post 3 -->
+                    <div class="blog-post-card">
+                        <img src="hinhanh/cheat_code.jpg" alt="Bài viết blog về Mẹo học tập hiệu quả" class="blog-post-image">
+                        <div class="blog-post-content">
+                            <h3>Chiến lược Học tập Trực tuyến Hiệu quả</h3>
+                            <p>Tối đa hóa tiềm năng học tập của bạn với các kỹ thuật học đã được chứng minh.</p>
+                            <a href="#" class="blog-post-link">Đọc thêm &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup Area -->
+        <section class="section-padding newsletter-section">
+            <div class="container">
+                <h2 class="newsletter-title">Luôn cập nhật với Bản tin của Chúng tôi</h2>
+                <p class="newsletter-description">Nhận các ưu đãi độc quyền, thông báo khóa học mới và thông tin chi tiết về học tập trực tiếp vào hộp thư đến của bạn.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Nhập địa chỉ email của bạn" class="newsletter-input" required>
+                    <button type="submit" class="btn-primary newsletter-button">Đăng ký ngay</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Secondary CTA -->
+        <section class="secondary-cta-section">
+            <div class="container">
+                <h2 class="secondary-cta-title">Bạn đã sẵn sàng bắt đầu học?</h2>
+                <a href="course.html" class="btn-primary secondary-cta-button">
+                    Duyệt Tất cả Khóa học của Chúng tôi
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <!-- About EduConnect -->
+            <div>
+                <h3 class="footer-heading">EduConnect</h3>
+                <p>Hành trình làm chủ các kỹ năng mới của bạn bắt đầu từ đây. Chúng tôi cung cấp các khóa học chất lượng cao, thực tiễn cho mọi người.</p>
+            </div>
+            <!-- Useful Links -->
+            <div>
+                <h3 class="footer-heading">Liên kết nhanh</h3>
+                <ul class="footer-links-list">
+                    <li><a href="#">Sơ đồ trang web</a></li>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                    <li><a href="#">Điều khoản dịch vụ</a></li>
+                    <li><a href="#">Câu hỏi thường gặp</a></li>
+                </ul>
+            </div>
+            <!-- Contact Information -->
+            <div>
+                <h3 class="footer-heading">Liên hệ chúng tôi</h3>
+                <p>123 Learning Lane, Knowledge City, World</p>
+                <p>Email: info@educonnect.com</p>
+                <p>Điện thoại: +1 (123) 456-7890</p>
+            </div>
+            <!-- Social Media -->
+            <div>
+                <h3 class="footer-heading">Theo dõi chúng tôi</h3>
+                <div class="footer-social-icons">
+                    <a href="#">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33V22H12c5.523 0 10-4.477 10-10z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M19.5 2h-15C2.691 2 1 3.691 1 5.5v13C1 20.309 2.691 22 4.5 22h15c1.809 0 3.5-1.691 3.5-3.5v-13C23 3.691 21.309 2 19.5 2zm-5.018 16.5H11.02V12.98h-2.342V10.5h2.342V8.908c0-2.364 1.34-3.561 3.57-3.561.876 0 1.76.155 1.76.155V7.91H16.03c-1.206 0-1.57.755-1.57 1.547V10.5h2.89l-.47 2.48H14.452v5.52z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.24 2.671a1.2 1.2 0 00-.918-.007L.952 7.027a.99.99 0 00-.472.85v8.232c0 .48.243.91.64 1.157l10.25 5.892a.99.99 0 00.95 0l10.25-5.892c.397-.247.64-.677.64-1.157V7.877a.99.99 0 00-.472-.85L12.918 2.664a1.2 1.2 0 00-.678.007zM11.993 4.14L19.23 7.82l-7.237 4.17L4.756 7.82l7.237-3.68zM4 9.17l6.73 3.874-6.73 3.874V9.17zm8 10.33l-6.73-3.874 6.73-3.874 6.73 3.874-6.73 3.874zm8-10.33l-6.73 3.874 6.73 3.874V9.17z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.291 2.84 7.92 6.712 9.07a.75.75 0 00.988-.503v-4.72a.75.75 0 00-.75-.75H7.5a.75.75 0 00-.75.75v1.5a.75.75 0 00.75.75h.75a.75.75 0 00.75-.75v-1.5c0-.986.804-1.75 1.75-1.75h1.5c.946 0 1.75.764 1.75 1.75v3.22a.75.75 0 00.75.75h2.25a.75.75 0 00.75-.75V12c0-5.523-4.477-10-10-10z" clip-rule="evenodd" /></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2023 EduConnect. Tất cả quyền được bảo lưu.
+        </div>
+    </footer>
+    <script type="text/javascript" src="index-script.js"></script>
+</body>
+</html>
